@@ -139,16 +139,6 @@
     "notified_start": true,
     "notified_end": false
   },
-  "raidhour20261125": {
-    "name": "Deoxys (Normal, Defense, Attack, and Speed Formes) Raid Hour",
-    "notified_start": true,
-    "notified_end": true
-  },
-  "pokemonspotlighthour2026-11-26": {
-    "name": "Noibat Spotlight Hour",
-    "notified_start": true,
-    "notified_end": true
-  },
   "twilight-wishes-2026": {
     "name": "Twilight Wishes",
     "notified_start": true,
