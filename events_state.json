@@ -147,7 +147,7 @@
   "max-mondays-2026-11-30": {
     "name": "Dynamax Cryogonal during Max Monday",
     "notified_start": true,
-    "notified_end": false
+    "notified_end": true
   },
   "go-pass-november-2026": {
     "name": "GO Pass: November",
