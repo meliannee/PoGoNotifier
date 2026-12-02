@@ -217,7 +217,7 @@
   "raidhour20261202": {
     "name": "Regidrago Raid Hour",
     "notified_start": true,
-    "notified_end": false
+    "notified_end": true
   },
   "pokemonspotlighthour2026-12-03": {
     "name": "Wimpod Spotlight Hour",
