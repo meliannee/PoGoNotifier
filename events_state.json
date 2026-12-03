@@ -24,11 +24,6 @@
     "notified_start": false,
     "notified_end": false
   },
-  "season-24-twilight-trails": {
-    "name": "Twilight Trails",
-    "notified_start": true,
-    "notified_end": true
-  },
   "gbl-twilight-trails_master-league_mega-catch-cup-great-league-edition": {
     "name": "Master League and Mega Catch Cup: Great League Edition | Twilight Trails",
     "notified_start": false,
@@ -138,21 +133,6 @@
     "name": "Pok\u00e9mon Night Out 2026 - London",
     "notified_start": true,
     "notified_end": false
-  },
-  "twilight-wishes-2026": {
-    "name": "Twilight Wishes",
-    "notified_start": true,
-    "notified_end": true
-  },
-  "max-mondays-2026-11-30": {
-    "name": "Dynamax Cryogonal during Max Monday",
-    "notified_start": true,
-    "notified_end": true
-  },
-  "go-pass-november-2026": {
-    "name": "GO Pass: November",
-    "notified_start": true,
-    "notified_end": true
   },
   "max-battle-day-december-2026": {
     "name": "Max Battle Day",
@@ -411,6 +391,16 @@
   },
   "clone-special-raid-day-2026": {
     "name": "Clone Special Raid Day",
+    "notified_start": false,
+    "notified_end": false
+  },
+  "ultra-night-pokemon-go-tour-alola-kaohsiung-2027": {
+    "name": "Ultra Night at Pok\u00e9mon GO Tour: Alola - Kaohsiung 2027",
+    "notified_start": false,
+    "notified_end": false
+  },
+  "ultra-night-pokemon-go-tour-alola-los-angeles-2027": {
+    "name": "Ultra Night at Pok\u00e9mon GO Tour: Alola - Los Angeles 2027",
     "notified_start": false,
     "notified_end": false
   }
