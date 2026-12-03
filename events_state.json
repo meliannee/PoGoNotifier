@@ -202,7 +202,7 @@
   "pokemonspotlighthour2026-12-03": {
     "name": "Wimpod Spotlight Hour",
     "notified_start": true,
-    "notified_end": false
+    "notified_end": true
   },
   "tropical-paradise-2026": {
     "name": "Tropical Paradise",
