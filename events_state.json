@@ -403,5 +403,10 @@
     "name": "Ultra Night at Pok\u00e9mon GO Tour: Alola - Los Angeles 2027",
     "notified_start": false,
     "notified_end": false
+  },
+  "chingling-hatch-day-2026": {
+    "name": "Chingling Hatch Day",
+    "notified_start": false,
+    "notified_end": false
   }
 }
